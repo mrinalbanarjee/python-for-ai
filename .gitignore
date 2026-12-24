@@ -4,3 +4,11 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Python caches and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors
+.vscode/
